@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Spotify-Web Player:Music for everyone</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+<link rel="icon" href="assests/logo.jpg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="main">
+    <div class="sidebar">
+      <div class="list">
+        <ul>
+          <div class="new" style="opacity: 1;">
+            <i class="fa-solid fa-home"></i>
+            <a href="#">Home</a>
+          </div >
+          <div class="new">
+            <i class="fa-solid fa-search"></i>
+            <a href="#">Search</a>
+          </div>
+        </ul>
+      </div>
+
+      <div class="library">
+          <ul class="lib">
+            <img src="assests/library_icon.jpg" alt="library">
+            <p id="your">Your Library</p>
+            <div class="tooltip">Collapse Your Library</div>
+                
+            <i class="fa-solid fa-plus" ></i>
+            <i class="fa-solid fa-arrow-right" ></i>
+          </ul>
+
+
+        <div class="create">
+          <p class="bold">Create your first playlist</p>
+          <p class="text">It's easy , we'll help you</p>
+          <button class="button">Create Playlist</button>
+        </div>
+
+        <div class="browse" style="height: 220px;">
+          <p class="bold">Let's find some podcasts to follow</p>
+          <p class="text">we'll keep you updated on new episodes</p>
+          <button class="button">Browse podcasts</button>
+        </div>
+      </div>
+    </div>
+    <div class="main-content">
+      <div class="main-con">
+        <div class="row">
+        <ul>
+          <img src= "assests/backward_icon.jpg" >
+          <img src= "assests/forward_icon.jpg" id="forward">
+            <button class="button" id="explore">Explore Preminum</button>
+            <button class="btn">
+            <i class="fa-solid fa-download"></i>
+            Install App
+            </button>
+           <i class="fa-solid fa-user" id="logo"></i>
+        </ul>
+ </div>
+        <div>
+          <p id="Recently">
+            Recently played
+          </p>
+          <div class="card">
+            <img src="assests/card1img.jpg" >
+            <p class="name">Top 50-Global</p>
+            <p class="description">Your daily updates of the most played</p>
+          </div>
+          
+        </div>
+     
+
+        <div class="another_row">
+          <p>Spotify original & exclusive podcasts</p>
+          <!-- <p id="show">Show all</p> -->
+        </div>
+    
+
+
+        <div>
+          <div class="card">
+            <img src="assests/card2img.jpg" >
+            <p class="name">Top 50-Global</p>
+            <p class="description">Your daily updates of the most played</p>
+          </div>
+
+          <div class="card">
+            <img src="assests/card3img.jpg" >
+            <p class="name">Top 50-Global</p>
+            <p class="description">Your daily updates of the most played</p>
+          </div>
+
+            <div class="card">
+            <img src="assests/card4img.jpg" >
+            <p class="name">Top 50-Global</p>
+            <p class="description">Your daily updates of the most played</p>
+          </div>
+
+          <div class="card">
+            <img src="assests/card3img.jpg" >
+            <p class="name">Top 50-Global</p>
+            <p class="description">Your daily updates of the most played</p>
+          </div>
+
+          <div class="card">
+            <img src="assests/card2img.jpg" >
+            <p class="name">Top 50-Global</p>
+            <p class="description">Your daily updates of the most played</p>
+          </div>
+
+          
+          <div>
+          <p>
+            Featured Charts
+          </p>
+          <div class="card">
+            <img src="assests/card5img.jpg" >
+            <p class="name">Top 50-Global</p>
+            <p class="description">Your daily updates of the most played</p>
+          </div>
+
+          <div class="card">
+            <img src="assests/card6img.jpg" >
+            <p class="name">Top 50-Global</p>
+            <p class="description">Your daily updates of the most played</p>
+          </div>
+
+          <div class="card">
+            <img src="assests/card1img.jpg" >
+            <p class="name">Top 50-Global</p>
+            <p class="description">Your daily updates of the most played</p>
+          </div>
+          
+        </div>
+
+         </div>
+    <!-- <div class="line">
+      ___________________________________________
+    </div> -->
+    </div>
+
+
+   
+  </div>
+
+   <div class="music-player">
+    <div class="song_played">
+      <img src="assests/card2img.jpg" id="song_img">
+      <div class="song_info">
+        <p class="song_name">Daylight</p>
+        <p class="author">David Kushner</p>
+      </div>
+      <i class="fa-solid fa-heart" ></i>
+      <i class="fa-solid fa-tv" ></i>
+    </div>
+    <div class="song_player">
+      <div class="player_controller">
+      <img src="assests/player_icon1.jpg" class="player_controller-icon">
+      <img src="assests/player_icon2.jpg" class="player_controller-icon">
+      <img src="assests/player_icon3.jpg" class="player_controller-icon" id="play">
+      <img src="assests/player_icon4.jpg" class="player_controller-icon">
+      <img src="assests/player_icon5.jpg" class="player_controller-icon">
+      </div>
+
+      <div class="playback_bar">
+      <span class="current-time">00.00</span>
+      <input type="range" min="0" max="100" class="progress_bar" step="1">
+      <span class="total-time">3.33</span>
+    </div>
+    </div>
+
+    
+    <div class="system_icon">
+      <i class="fa-solid fa-play-circle" ></i>
+      <i class="fa-solid fa-microphone" ></i>
+      <i class="fa-solid fa-bars" ></i>
+      <i class="fa-solid fa-grip-horizontal" ></i>
+      <i class="fa-solid fa-volume-high" ></i>
+      <b style="align-self: center; font-weight: bolder;">___________</b>
+      
+    </div>
+   </div>
+</body>
+</html>

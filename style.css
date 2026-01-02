@@ -1,0 +1,476 @@
+*
+{
+  font-family: Montserrat , sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+body
+{
+  background-color: black;
+  color: white;
+  overflow: hidden;
+}
+
+.main
+{
+  display: flex;
+}
+
+.sidebar
+{
+  background-color: black;
+  height: 100vh;
+  width: 340px;
+  transition: all 0.1ms linear;
+}
+
+.sidebar .list
+{
+  border-radius: 10px;
+  background-color: #1f1f1f;
+  /* padding: 15px; */
+  margin: 5px;
+  height: 100px;
+  line-height: 45px;
+}
+
+.list i
+{
+  margin-left: 15px;
+  margin-right: 10px;
+}
+.list a
+{
+  text-decoration: none;
+  color: white;
+  margin: 10px;
+}
+
+.list .new
+{
+  opacity: 0.5;
+  transition: all 0.1ms linear;
+}
+.list .new:hover
+{
+  opacity: 1;
+}
+.library
+{
+  border-radius: 10px;
+  background-color: rgb(31, 31, 31);
+  margin: 8px;
+  height: 600px;
+}
+.library .lib img
+{
+  height: 17px;
+  width: 17px;
+  display: inline-block;
+  padding: 10px;
+}
+
+.library .lib p
+{
+  font-size: 16px;
+  padding-left:10px ;
+  padding-right: 80px;
+  margin-top: 10px;
+}
+
+.library .lib i
+{
+  padding: 15px;
+  transition: all 0.1ms linear;
+}
+
+.tooltip
+{
+  position: absolute;
+  left: 25px;
+  top: 85px;
+  color: white;
+  opacity: 0;
+  
+}
+
+#your:hover
+{
+  opacity: 1;
+}
+
+.library .lib i:hover
+{
+  opacity: 1;
+}
+
+
+.library .lib
+{
+  display: flex;
+  flex-direction: row;
+  color: white;
+  opacity: 0.5;
+  transition: all 0.1ms linear;
+}
+
+.library .lib:hover
+{
+  opacity: 1;
+}
+
+.library .lib ul p
+{
+  display: inline-block;
+}
+
+.create , .browse
+{
+  background-color: rgb(45, 45, 45);
+  border-radius: 10px;
+  margin: 5px;
+  height: 150px;
+  line-height: 35px;
+}
+
+.bold
+{
+  font-weight: 700;
+  font-size: 18px;
+  padding-left:20px ;
+  padding-top: 10px;
+}
+
+.text
+{
+  font-weight: 500;
+  font-size: 15px;
+  padding-left:20px ;
+}
+
+.button
+{
+  color: black;
+  background-color: white;
+  font-size: 14px;
+  font-weight: 600;
+  padding-left: 15px;
+  padding-top: 5px;
+  padding-right: 15px;
+  padding-bottom: 5px;
+  border-radius: 20px;
+  margin-left:20px ;
+  margin-top: 20px;
+  border: none;
+}
+
+.main-content
+{
+  background-color:black;
+  height: 100vh;
+  flex: 1;
+  overflow: auto;
+  padding: 5px;
+}
+
+.main-con
+{
+    border-radius: 10px;
+    height:1200px;
+    flex: 1;
+    padding-bottom: 120px;
+    background-color: #1f1f1f;
+}
+
+.row
+{
+  height: 50px;
+  width: 1fr;
+  background-color: rgb(29, 29, 29);
+  position: absolute;
+  right: 15px;
+  top: 0;
+  left: 345px;
+  border: 10px;
+  padding-top: 10px;
+}
+.row img
+{
+  height: 25px;
+  width: 25px;
+  border-radius: 20px;
+  margin-left: 10px;
+  margin-top:0;
+}
+
+.btn 
+{
+  background-color: black;
+  color: white;
+  font-size: 14px;
+  padding-left: 15px;
+  padding-top: 5px;
+  padding-right: 15px;
+  padding-bottom: 5px;
+  border-radius: 20px;
+  border:none;
+
+}
+
+@media (max-width:1000px)
+{
+  #explore
+  {
+    opacity: 0;
+  }
+  #forward
+  {
+    opacity: 0;
+  }
+}
+
+ul .button
+{
+  position: absolute;
+  right: 180px;
+  margin-top:5px;
+  padding-left: 15px;
+  padding-top: 5px;
+  padding-right: 15px;
+  padding-bottom: 5px;
+  border-radius: 20px;
+  transition: all 0.1ms linear;
+}
+
+ul .btn
+{
+  position:absolute;
+  right: 62px;
+  margin-top: 5px;
+}
+
+#logo
+{
+  position: absolute;
+  right: 28px;
+  margin-top: 10px;
+}
+
+
+.card
+{
+  height: 280px;
+  width: 180px;
+  border-radius: 5px;
+  margin-top: 20px;
+  margin-left: 20px;
+  margin-bottom: 20px;
+  background-color:rgb(37, 37, 37);
+  padding: 10px;
+  line-height: 17px;
+  display: inline-block;
+  transition: all 0.1ms linear;
+}
+
+.card:hover
+{
+  background-color: rgb(43, 43, 43);;
+}
+
+.card img
+{
+  height: 200px;
+  width: 180px;
+  border-radius: 8px;
+}
+
+.main-content p
+{
+  font-size: 25px;
+  font-weight: bolder; 
+  margin-left: 20px;
+  margin-top: 15px;
+}
+
+.card .name
+{
+  font-weight: bolder;
+  font-size: 22px;
+  margin-left:10px ;
+}
+
+.card .description
+{
+  font-size: 15px;
+  font-weight: 300;
+  color: gray;
+  letter-spacing: 1px;
+  margin-left:10px ;
+}
+
+.another_row p
+{
+  font-size: 24px;
+  display: inline-block;
+}
+
+#show
+{
+  display: inline-block;
+  font-size: 15px;
+  color: gray;
+  position: fixed;
+  left: 670px;
+  font-weight: 300;
+}
+
+/* .line
+{
+  position: relative;
+  color: white;
+  bottom: -20px;
+  right: -700px;
+  left: 0;
+} */
+.music-player
+{
+  position: fixed;
+  background-color: #000000;
+  bottom: 0;
+  width:100%;
+  height: 72px;
+  display: flex;
+  flex-direction: row;
+}
+
+.song_played , .system_icon
+{
+  width: 25%;
+  background-color: black;
+  display: flex;
+  flex-direction: row;
+}
+
+.song_player
+{
+  width:50%;
+  background-color: rgb(0, 0, 0);
+}
+
+.player_controller
+{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 10px;
+}
+.player_controller-icon
+{
+  height: 16px;
+  margin-right: 28px;
+  opacity: 0.5;
+  transition: all 0.1ms linear;
+}
+
+.player_controller-icon:hover
+{
+  opacity: 1;
+}
+
+#play
+{
+  height: 32px; 
+  opacity: 1;
+}
+
+.progress_bar{
+  width: 60%;
+  appearance: none;
+  background-color: transparent;
+  cursor: pointer;
+}
+
+.progress_bar::-webkit-slider-runnable-track
+{
+  background-color:#ddd;
+  border-radius: 100px;
+  height: 3px;
+}
+
+.progress_bar::-webkit-slider-thumb
+{
+  appearance: none;
+  height: 16px;
+  width: 16px;
+  background-color: #1bd760;
+  border-radius: 50%;
+  margin-top: -6px;
+}
+
+.system_icon
+{
+  background-color: rgb(0, 0, 0);
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  align-self: center;
+  margin:5px;
+}
+.system_icon i
+{
+  margin: 25px 7px ;
+  
+}
+
+#song_img
+{
+  height: 45px;
+  position: relative;
+  margin: 12px 20px;
+  border-radius: 2px;
+}
+
+.song_info
+{
+  color: white;
+  margin: 15px 20px;
+  line-height: 20px;
+}
+
+.song_name
+{
+  font-size: 14px;
+  font-weight: bolder;
+
+}
+
+.author
+{
+  font-size: 12px;
+}
+
+.song_played i{
+  margin: 30px 10px;
+}
+
+@media (max-width:1000px)
+{
+  .song_played
+  {
+    opacity: 0;
+  }
+
+  .system_icon
+  {
+    opacity: 0;
+  }
+
+}
+
+@media (max-width:800px)
+{
+  .sidebar{
+    width:290px;
+  }
+}
